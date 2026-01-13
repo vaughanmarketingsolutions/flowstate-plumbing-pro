@@ -1,0 +1,7 @@
+{
+  "name": "FlowState Plumbing Pro",
+  "description": "A high-converting, professional plumbing website featuring AI-powered diagnostics, real-time booking, and service showcases.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
